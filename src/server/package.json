@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.3",
     "homebridge": "^1.1.6",
     "nocache": "^2.1.0",
     "ring-client-api": "^9.12.6"
