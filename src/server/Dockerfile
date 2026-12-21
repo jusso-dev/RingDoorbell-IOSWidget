@@ -1,8 +1,8 @@
-FROM node:10.16.3-alpine
+FROM node:22-alpine
 
 WORKDIR /usr/src/app
 
-COPY package.json .
+COPY package*.json ./
 
 RUN npm install
 

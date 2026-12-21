@@ -9,7 +9,7 @@ app.disable('x-powered-by')
 app.disable('etag')
 
 const { env } = process
-const port = 5005 || env.PORT
+const port = env.PORT || 5005
 const ringSecret = env.ringSecret
 
 const ringApi = new RingApi({
